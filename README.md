@@ -56,3 +56,6 @@ This project demonstrates practical use of Pandas for data preprocessing, data m
 Author
 
 CSE (AI & Data Science) Student at NIT Patna
+
+Project Preview
+Sales Analysis by Product
